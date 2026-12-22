@@ -1,5 +1,7 @@
 build/
 dist/
+release/
+packaging/payload.zip
 *.user
 *.autosave
 .DS_Store
